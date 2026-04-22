@@ -8,7 +8,7 @@ Original paper: https://arxiv.org/pdf/2412.06014
 
 Report: 
 
-Members:   Deepak Chaurasia {220330}       Riya Mittal {220901}       J Kartik Sai {241280001}
+Deepak Chaurasia {220330} 
 
 Note: The commit message "Added snn to knn.py" is our contribution to the code, everthing else is from the original github repository
 
